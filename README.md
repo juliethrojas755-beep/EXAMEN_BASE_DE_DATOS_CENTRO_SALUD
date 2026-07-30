@@ -15,16 +15,7 @@ El centro de salud no tenía un sistema centralizado y era difícil saber quién
 
 ## Diagrama
 
-```mermaid
-erDiagram
-    EMPLEADO ||--o{ MEDICO : supervisa
-    MEDICO   ||--o{ PACIENTE : atiende
-    MEDICO   ||--o{ HORARIO_CONSULTA : tiene
-    MEDICO   ||--o{ SUSTITUCION : "sustituto / sustituido"
-    MEDICO   ||--o{ VACACION : tiene
-    EMPLEADO ||--o{ VACACION : tiene
 ```
-
 En la carpeta `diagrama` está la imagen completa del modelo con todos los campos.
 
 ## Cómo ejecutarlo
